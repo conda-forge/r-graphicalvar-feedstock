@@ -3,7 +3,7 @@
 
 package:
   name: r-graphicalvar
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 32ed7451a34b91a0156482c84f1b6e225b354558f13f561ccb31c131e7fd881d
 
 build:
-  number: 0
+  number: 1
 
   rpaths:
     - lib/R/lib/
